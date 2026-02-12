@@ -1,21 +1,22 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle } from "lucide-react";
+import { CyberCard } from "@/components/ui/cyber-card";
+import { AlertTriangle } from "lucide-react";
+import { Link } from "wouter";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <Card className="w-full max-w-md mx-4">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
-          </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
-          </p>
-        </CardContent>
-      </Card>
+    <div className="min-h-screen w-full flex items-center justify-center bg-background p-4">
+      <CyberCard className="max-w-md w-full text-center border-destructive/50">
+        <div className="flex justify-center mb-6">
+          <AlertTriangle className="w-16 h-16 text-destructive animate-pulse" />
+        </div>
+        <h1 className="text-4xl font-display font-bold text-destructive mb-2">404 ERROR</h1>
+        <p className="font-mono text-muted-foreground mb-8">
+          SIGNAL LOST. SECTOR NOT FOUND.
+        </p>
+        <Link href="/" className="text-primary hover:underline font-mono uppercase tracking-widest">
+          Return to Mission Control
+        </Link>
+      </CyberCard>
     </div>
   );
 }
