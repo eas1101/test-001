@@ -48,8 +48,8 @@ export default function Settings() {
   return (
     <div className="max-w-4xl mx-auto space-y-8">
       <div>
-        <h1 className="text-3xl font-display font-bold uppercase">System Configuration</h1>
-        <p className="text-muted-foreground font-mono text-sm">DATA SOURCES & SCORING PARAMETERS</p>
+        <h1 className="text-3xl font-display font-bold uppercase">系統設定</h1>
+        <p className="text-muted-foreground font-mono text-sm">資料來源與評分參數</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

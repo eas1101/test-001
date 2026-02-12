@@ -22,7 +22,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             className="inline-block px-3 py-1 bg-primary/10 border border-primary/30 text-primary text-xs font-mono uppercase tracking-widest"
           >
-            Mission Control
+            控制中心
           </motion.div>
           
           <motion.h1 
@@ -31,9 +31,9 @@ export default function Home() {
             transition={{ delay: 0.1 }}
             className="text-5xl md:text-7xl font-display font-black uppercase leading-tight bg-gradient-to-r from-foreground to-foreground/50 bg-clip-text text-transparent"
           >
-            Scout <br />
-            <span className="text-primary neon-text">Analyze</span> <br />
-            Dominate
+            蒐集 <br />
+            <span className="text-primary neon-text">分析</span> <br />
+            制勝
           </motion.h1>
 
           <motion.p 
@@ -42,7 +42,7 @@ export default function Home() {
             transition={{ delay: 0.2 }}
             className="text-lg text-muted-foreground max-w-md font-body"
           >
-            Advanced FRC robotics scouting system. Collect match data, visualize performance metrics, and execute winning strategies.
+            進階 FRC 機器人競賽蒐集系統。收集比賽數據，視覺化性能指標，執行制勝策略。
           </motion.p>
 
           <motion.div 
@@ -53,12 +53,12 @@ export default function Home() {
           >
             <Link href="/scout">
               <CyberButton size="lg" icon={<Zap className="w-5 h-5" />}>
-                Start Scouting
+                開始蒐集
               </CyberButton>
             </Link>
             <Link href="/analysis">
               <CyberButton variant="ghost" size="lg" icon={<Activity className="w-5 h-5" />}>
-                View Data
+                查看數據
               </CyberButton>
             </Link>
           </motion.div>
@@ -69,25 +69,25 @@ export default function Home() {
           <StatsCard 
             icon={<Database className="text-primary" />} 
             value={isLoading ? "..." : totalMatches} 
-            label="Total Records" 
+            label="總紀錄數" 
             delay={0.1}
           />
           <StatsCard 
             icon={<Trophy className="text-accent" />} 
             value={isLoading ? "..." : uniqueTeams} 
-            label="Teams Tracked" 
+            label="已追蹤隊伍" 
             delay={0.2}
           />
           <StatsCard 
             icon={<UploadCloud className="text-purple-500" />} 
-            value="LOCAL" 
-            label="Data Source" 
+            value="本地" 
+            label="資料來源" 
             delay={0.3}
           />
           <StatsCard 
             icon={<Activity className="text-green-500" />} 
-            value="ACTIVE" 
-            label="System Status" 
+            value="在線" 
+            label="系統狀態" 
             delay={0.4}
           />
         </div>

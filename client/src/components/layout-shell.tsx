@@ -8,11 +8,11 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
-  { label: "Home", path: "/", icon: Home },
-  { label: "Scout", path: "/scout", icon: ClipboardList },
-  { label: "Analysis", path: "/analysis", icon: BarChart2 },
-  { label: "Compare", path: "/compare", icon: GitCompare },
-  { label: "Settings", path: "/settings", icon: Settings },
+  { label: "首頁", path: "/", icon: Home },
+  { label: "數據蒐集", path: "/scout", icon: ClipboardList },
+  { label: "隊伍分析", path: "/analysis", icon: BarChart2 },
+  { label: "隊伍比較", path: "/compare", icon: GitCompare },
+  { label: "系統設定", path: "/settings", icon: Settings },
 ];
 
 export function LayoutShell({ children }: { children: React.ReactNode }) {

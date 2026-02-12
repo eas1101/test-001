@@ -74,11 +74,11 @@ export default function Scout() {
     <div className="max-w-3xl mx-auto space-y-8">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-3xl font-display font-bold uppercase">Scout Interface</h1>
-          <p className="text-muted-foreground font-mono text-sm">INPUT MATCH TELEMETRY</p>
+          <h1 className="text-3xl font-display font-bold uppercase">蒐集介面</h1>
+          <p className="text-muted-foreground font-mono text-sm">輸入比賽遙測數據</p>
         </div>
         <div className="px-3 py-1 bg-accent/10 border border-accent/30 text-accent text-xs font-mono animate-pulse">
-          LIVE FEED
+          即時連線
         </div>
       </div>
 
